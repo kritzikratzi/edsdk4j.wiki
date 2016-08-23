@@ -38,4 +38,21 @@ should give that output. Unfortunately the current output of that tool is:
 /Volumes/HD2014-02/Users/wf/Library/Frameworks/EdSdk
 ```
 
-which isn't of much help since it doesn't have the version number assigned by Canon
+which isn't of much help since it doesn't have the version number assigned by Canon.
+
+The EDSDK included in EOS Utility 2 doesn't look much better:
+```
+/Applications/Canon Utilities/EOS Utility/EU2/EOS Utility 2.app/Contents/Frameworks/EDSDK.framework/Versions/A>ls -l EDSDK 
+-rwxr-xr-x  1 root  admin  1353696  3 Feb  2015 EDSDK
+otool -L EDSDK 
+EDSDK:
+	@executable_path/../Frameworks/EDSDK.framework/Versions/A/EDSDK (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/Frameworks/ImageCaptureCore.framework/Versions/A/ImageCaptureCore (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/Frameworks/Cocoa.framework/Versions/A/Cocoa (compatibility version 1.0.0, current version 19.0.0)
+	/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation (compatibility version 300.0.0, current version 945.18.0)
+	/usr/lib/libobjc.A.dylib (compatibility version 1.0.0, current version 228.0.0)
+	/usr/lib/libstdc++.6.dylib (compatibility version 7.0.0, current version 56.0.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 169.3.0)
+	/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit (compatibility version 45.0.0, current version 1187.39.0)
+	/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation (compatibility version 150.0.0, current version 744.19.0)
+```
