@@ -1,0 +1,23 @@
+First of all we need a current 64 Bit library and therefore to refactor EDSDK4J for the latest version of the EDSDK.
+Currently EDSDK4J does not check the library version. 
+On Windows a check might be possible as outlined in
+* http://stackoverflow.com/questions/3037008/assembly-version-from-command-line
+On MacOSX 
+```
+otool -L
+```
+should give that output. Unfortunately the current output of that tool is:
+```
+	@executable_path/../Frameworks/EDSDK.framework/Versions/A/EDSDK (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/Frameworks/ImageCaptureCore.framework/Versions/A/ImageCaptureCore (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/Frameworks/Cocoa.framework/Versions/A/Cocoa (compatibility version 1.0.0, current version 19.0.0)
+	/usr/lib/libstdc++.6.dylib (compatibility version 7.0.0, current version 56.0.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 169.3.0)
+	/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit (compatibility version 45.0.0, current version 1187.39.0)
+	/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation (compatibility version 150.0.0, current version 744.19.0)
+	/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation (compatibility version 300.0.0, current version 945.18.0)
+	/usr/lib/libobjc.A.dylib (compatibility version 1.0.0, current version 228.0.0)
+/Volumes/HD2014-02/Users/wf/Library/Frameworks/EdSdk
+```
+
+which isn't of much help since it doesn't have the version number assigned by Canon
