@@ -2,6 +2,7 @@ First of all we need a current 64 Bit library and therefore to refactor EDSDK4J 
 Currently EDSDK4J does not check the library version. 
 On Windows a check might be possible as outlined in
 * http://stackoverflow.com/questions/3037008/assembly-version-from-command-line
+
 On MacOSX 
 ```
 otool -L
