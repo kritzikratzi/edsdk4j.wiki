@@ -10,6 +10,15 @@ c:\Users\wf\workspace\edsdk4j-2016-08-20\EDSDK\Dll>wmic datafile where name="c:\
 Version
 2.14.10.13
 ```
+and this also:
+```
+c:\Users\wf\workspace\edsdk4j-2016-08-20\EDSDK\Dll>powershell (Get-Item edsdk.dl
+l).VersionInfo
+
+ProductVersion   FileVersion      FileName
+--------------   -----------      --------
+2, 14, 10, 13    2, 14, 10, 13    C:\Users\wf\workspace\edsdk4j-2016-08-20\E...
+```
 
 On MacOSX 
 ```
