@@ -3,6 +3,14 @@ Currently EDSDK4J does not check the library version.
 On Windows a check might be possible as outlined in
 * http://stackoverflow.com/questions/3037008/assembly-version-from-command-line
 
+This works:
+```
+c:\Users\wf\workspace\edsdk4j-2016-08-20\EDSDK\Dll>wmic datafile where name="c:\
+\Users\\wf\\workspace\\edsdk4j-2016-08-20\\EDSDK\\Dll\\edsdk.dll" get version
+Version
+2.14.10.13
+```
+
 On MacOSX 
 ```
 otool -L
