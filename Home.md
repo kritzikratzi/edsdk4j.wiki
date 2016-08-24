@@ -85,14 +85,3 @@ since 2014-08 at github:
 * https://github.com/BITPlan/edsdk4j/
 merged here on 2016-08-23
 
-# Links
-## EDSDK4J on github
-* https://github.com/kritzikratzi/edsdk4j
-
-## JNA
-* https://github.com/java-native-access/jna
-* http://stackoverflow.com/questions/13510975/jnawhat-is-the-purpose-of-getfieldorder-in-structure-class
-* http://stackoverflow.com/questions/18876512/jna-cast-to-struct-from-void
-
-## jnaerator
-* https://github.com/nativelibs4java/JNAerator
