@@ -1,5 +1,5 @@
 ## releasing to sonatype repository
-As of 2016-08-23 this is the command to relase
+As of 2016-08-23 this is the command to release to the central maven repository via Sonatype
 
 ```
 mvn -P dist deploy -D skipTests 
