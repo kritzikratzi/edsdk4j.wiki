@@ -10,4 +10,6 @@ and if successful
 mvn -P dist nexus-staging:release
 ```
 
-The above procedure currently works with WF's Sonatype account
+The above procedure currently works with WF's Sonatype account but throws an error.
+# checking the sonatype repository
+https://oss.sonatype.org/#nexus-search;quick~edsdk4j
