@@ -81,6 +81,10 @@ since 2014-08 at github:
 14 other Forks e.g.
 * https://github.com/yeroc/edsdk4j
 
+2014/2015: Ananta Palani
+* Added most of the missing constants and commands
+* Cleaned and improved the project all around
+
 2016 Wolfgang Fahl: 
 * https://github.com/BITPlan/edsdk4j/
 merged here on 2016-08-23
